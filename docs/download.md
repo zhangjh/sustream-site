@@ -24,7 +24,7 @@ head:
 
 国内用户推荐通过 CDN 直链下载最新版本 APK：
 
-👉 <a href="https://r2.zhangjh.cn/sustream/SuStream-latest.apk" onclick="LA.track('download_r2');">下载最新版 APK（CDN 直链）</a>
+👉 <a href="https://r2.zhangjh.cn/sustream/app-china-release.apk" onclick="LA.track('download_r2');">下载最新版 APK（CDN 直链）</a>
 
 ### GitHub Release（备用）
 
